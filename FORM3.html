@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form Practice 03</title>
+    </head>
+    <body>
+        <h2>Job Application</h2>
+        <forms>
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name"><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email"><br><br>
+
+            <label for="phone">Phone:</label>
+            <input type="tel" name="phone" id="phone"><br><br>
+
+            <label for="resume">Resume:</label>
+            <input type="file" name="resume" id="resume"><br><br>
+
+            <label for="ex">Experience(years)</label>
+            <input type="number" name="ex" id="ex" min="0" max="10"><br><br>
+
+            <fieldset>
+                <legend>Skills:</legend>
+                <label for="skill1">HTML</label>
+                <input type="checkbox" name="skill1" id="skill1"><br><br>
+
+                <label for="skill2">CSS</label>
+                <input type="checkbox" name="skill2" id="skill2"><br><br>
+
+                <label for="skill3">JavaScript</label>
+                <input type="checkbox" name="skill3" id="skill3"><br><br>
+
+                </fieldset> 
+                <label for="edu" >Highest Education:</label><br><br>
+                <select name="edu" id="edu">
+                    <option>Primary</option>
+                    <option>Secondary</option>
+                    <option>Higher Secondary</option>
+                    <option>Undergraduate</option>
+                    <option>PostGraduate</option>
+                </select><br><br>
+                <label for="avail">Availability</label><br>
+                <input type="radio" name="avail" id="avail">Full-Time<br>
+                <input type="radio" name="avail" id="avail">Part-Time <br>
+
+                <label for="extra">Additional Comment</label><br>
+                <textarea name="extra" id="extra" cols="45" rows="10"></textarea>
+
+                <input type="submit" value="Submit Application">
+                
+        </forms>
+    </body>
+</html>
